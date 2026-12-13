@@ -38,6 +38,7 @@ function escape1($str)
 </head>
 <body >
 Add comment by Kaji<br>
+Updated at 2026-12-13 4-9 by Kaji<br>
 Last Access Time<br><br>
 <?php foreach ($rec as $a):?>
         <?=escape1($a)?><br>
